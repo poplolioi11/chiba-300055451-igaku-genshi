@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25432088",
+  "concept_doi": "10.5281/zenodo.25431504",
+  "base_archive_sha256": "6796ae887a7739ff10a851d0301c824800f3b2192a94b7653c09116d058f6cfa",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 4,
+      "unit": "004L03",
+      "start": 24,
+      "end": 25,
+      "before": "劣",
+      "after": "弟",
+      "decision": "採用",
+      "reason": "歳下上兩點接折筆及豎撇，像弟，下接子。",
+      "source_image_sha256": "453217a4234545c58a51f94dcbf9ce8f5add68a1cf5c38029fcdd610971d1f0b",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055451/v4/CBUL/CBUL-11068/CBUL-11068-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1593,
+        609,
+        1902,
+        3057
+      ],
+      "bbox_image_sha256": "453217a4234545c58a51f94dcbf9ce8f5add68a1cf5c38029fcdd610971d1f0b"
+    }
+  ]
+}
